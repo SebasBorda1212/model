@@ -1,0 +1,152 @@
+/* ====== GLOBAL ====== */
+:root{
+  --bg-main: #111111;
+  --panel: #121212; /* Tarjeta modal: gris oscuro */
+  --panel-border: #2a2a2a; /* borde */
+  --accent: #ff0033;
+  --muted: #bdbdbd;
+  --card-bg: #181818;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg-main);
+  color:#fff;
+  font-family: "Inter", Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* NAV */
+.nav-dark{background:#000}
+.text-red{color:var(--accent) !important}
+
+/* CAROUSEL */
+.carousel .carousel-item img{object-fit:cover; height:500px}
+
+/* CLIENTES */
+.bg-dark2{background:#0d0d0d}
+.client-logo{max-width:80px; filter:brightness(0.9)}
+
+/* CARDS */
+.card-dark{
+  background:var(--card-bg);
+  border-radius:14px;
+  padding:18px;
+  transition:transform .25s, box-shadow .25s;
+}
+.card-dark:hover{transform:translateY(-6px); box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.img-brand{width:150px; height:150px; object-fit:cover}
+
+/* BOTONES */
+.btn-red{
+  background:var(--accent);
+  border:none;
+  padding:10px 22px;
+  color:#fff;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+}
+.btn-red:hover{filter:brightness(.95)}
+
+/* FOOTER */
+footer{background:transparent}
+
+/* ====== OVERLAY + CUSTOM MODAL (GRIS OSCURO con borde) ====== */
+.overlay{
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  z-index: 999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* modal wrapper centered (hidden by default via .hidden) */
+.custom-modal{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1000;
+}
+
+/* Modal content: gris oscuro y borde suave */
+.custom-modal-content{
+  width: 380px;
+  max-width: calc(100% - 40px);
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  color:#fff;
+  animation: modalIn .22s ease;
+}
+
+/* Close button */
+.modal-close{
+  position:absolute;
+  top:12px;
+  right:12px;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:none;
+  background:#eee;
+  color:#111;
+  font-size:18px;
+  line-height:0;
+  cursor:pointer;
+}
+
+/* header (icon + title) */
+.modal-header-custom{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+}
+.modal-icon{width:46px; height:46px; border-radius:50%; object-fit:cover}
+#modalTitle{margin:0; font-size:1.125rem}
+
+/* text */
+.modal-text{color:var(--muted); margin-bottom:12px; font-size:.95rem}
+
+/* input */
+.modal-input{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #262626;
+  background:#0e0e0e;
+  color:#fff;
+  margin-bottom:12px;
+}
+
+/* send button */
+.modal-send{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  background:var(--accent);
+  border:none;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* Utility */
+.hidden{display:none}
+
+/* animation */
+@keyframes modalIn{
+  from{opacity:0; transform:translateY(-8px) scale(.995)}
+  to{opacity:1; transform:translateY(0) scale(1)}
+}

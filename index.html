@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodog — Premium Dark</title>
+
+    <!-- Bootstrap (solo para componentes como el carousel) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm nav-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-red d-flex align-items-center" href="#">
+            <img src="IMG/logo.png" width="40" height="40" class="me-2 rounded-circle" alt="logo">
+            Foodog
+        </a>
+    </div>
+</nav>
+
+<!-- CARRUSEL -->
+<div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-slide-to="0" data-bs-target="#carouselExampleIndicators" class="active"></button>
+        <button type="button" data-bs-slide-to="1" data-bs-target="#carouselExampleIndicators"></button>
+        <button type="button" data-bs-slide-to="2" data-bs-target="#carouselExampleIndicators"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active" style="max-height: 500px;">
+            <img src="IMG/imagen 1.jpg" class="d-block w-100" alt="1">
+        </div>
+        <div class="carousel-item" style="max-height: 500px;">
+            <img src="IMG/imagen 2.jpg" class="d-block w-100" alt="2">
+        </div>
+        <div class="carousel-item" style="max-height: 500px;">
+            <img src="IMG/imagen 3.jpg" class="d-block w-100" alt="3">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+</div>
+
+<!-- CLIENTES -->
+<div class="container-fluid bg-dark2 py-4 text-center">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-4 col-md-2"><img src="IMG/clients-1.webp" class="client-logo" alt=""></div>
+            <div class="col-4 col-md-2"><img src="IMG/clients-2.webp" class="client-logo" alt=""></div>
+            <div class="col-4 col-md-2"><img src="IMG/clients-5.webp" class="client-logo" alt=""></div>
+            <div class="col-4 col-md-2"><img src="IMG/clients-6.webp" class="client-logo" alt=""></div>
+        </div>
+    </div>
+</div>
+
+<!-- SABER -->
+<div class="container mt-5">
+    <h2 class="text-center text-red fw-bold">DEBERÍAS SABER QUE...</h2>
+
+    <div class="row text-white mt-3">
+        <div class="col">
+            Los carros modernos incorporan tecnologías que mejoran tanto
+            el rendimiento como la seguridad. Hoy en día, la mayoría de
+            vehículos cuentan con sistemas de asistencia como frenado
+            automático, control de estabilidad y sensores de parqueo.
+        </div>
+
+        <div class="col">
+            Los vehículos actuales están diseñados para ofrecer una
+            experiencia de conducción más inteligente y conectada.
+            Muchos modelos incluyen pantallas táctiles, integración con
+            el celular y cámaras 360°.
+        </div>
+    </div>
+
+    <div class="row mt-4 text-center">
+        <div class="col">
+            <button id="btnInfo" class="btn-red">Más información...</button>
+        </div>
+    </div>
+</div>
+
+<!-- MARCAS -->
+<div class="container mt-5">
+    <h2 class="text-center text-red fw-bold mb-4">MARCAS MÁS VENDIDAS...</h2>
+
+    <div class="row justify-content-center">
+
+        <!-- AUDI -->
+        <div class="col-md-4 mb-4">
+            <div class="card-dark text-center">
+                <img src="IMG/tar1.jpg" class="card-img-top rounded-circle img-brand" alt="Audi">
+                <div class="card-body">
+                    <h5 class="text-red fw-bold">Audi</h5>
+                    <p class="text-white">
+                        Audi destaca por su combinación de lujo y tecnología.
+                    </p>
+                    <button id="btn1" class="btn-red">Más información...</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAZDA -->
+        <div class="col-md-4 mb-4">
+            <div class="card-dark text-center">
+                <img src="IMG/tar3.jpg" class="card-img-top rounded-circle img-brand" alt="Mazda">
+                <div class="card-body">
+                    <h5 class="text-red fw-bold">Mazda</h5>
+                    <p class="text-white">
+                        Mazda ofrece diseño elegante, rendimiento y seguridad.
+                    </p>
+                    <button id="btn2" class="btn-red">Más información...</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- BENEFICIOS 1 -->
+<div class="container mt-5">
+    <div class="card-dark mb-3">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-5">
+                <img src="IMG/imagen 4.jpg" class="img-fluid rounded-start" alt="">
+            </div>
+            <div class="col-md-7 p-4">
+                <h3 class="fw-bold text-red">Mazda CX-30</h3>
+                <p class="text-white">
+                    La CX-30 combina diseño premium con tecnología Skyactiv.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- BENEFICIOS 2 -->
+<div class="container mt-5">
+    <div class="card-dark mb-3">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-7 p-4">
+                <h3 class="fw-bold text-red">Chevrolet Tahoe</h3>
+                <p class="text-white">
+                    Potente, espaciosa y con tecnología de seguridad avanzada.
+                </p>
+            </div>
+            <div class="col-md-5">
+                <img src="IMG/imagen 5.jpg" class="img-fluid rounded-end" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="container-fluid bg-dark2 p-5 text-center text-secondary">
+    © 2025 Creado por SEBAS PTE — Todos los derechos reservados
+</footer>
+
+<!-- CUSTOM MODAL (PERSONALIZADO) -->
+<div id="customModal" class="custom-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="custom-modal-content">
+        <button id="closeModal" class="modal-close" aria-label="Cerrar modal">×</button>
+
+        <div class="modal-header-custom">
+            <img src="IMG/logo.png" class="modal-icon" alt="logo">
+            <h3 id="modalTitle">Mantente en Contacto</h3>
+        </div>
+
+        <p class="modal-text">
+            Suscríbete para recibir actualizaciones, noticias y contenido exclusivo.
+        </p>
+
+        <input type="email" id="modalEmail" placeholder="tucorreo@gmail.com" class="modal-input" />
+
+        <button id="modalSend" class="modal-send">Enviar</button>
+    </div>
+</div>
+
+<div id="overlay" class="overlay hidden" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
